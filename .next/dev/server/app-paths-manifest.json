@@ -1,0 +1,7 @@
+{
+  "/api/gamification/stats/route": "app/api/gamification/stats/route.js",
+  "/creator/page": "app/creator/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/page": "app/page.js",
+  "/profile/page": "app/profile/page.js"
+}

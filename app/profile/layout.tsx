@@ -1,0 +1,17 @@
+import type React from "react"
+import { redirect } from "next/navigation"
+import { auth } from "@clerk/nextjs/server"
+
+export default async function ProfileLayout({
+  children,
+}: {
+  children: React.ReactNode
+}) {
+  const { userId } = await auth()
+
+  if (!userId) {
+    redirect("/")
+  }
+
+  return <>{children}</>
+}

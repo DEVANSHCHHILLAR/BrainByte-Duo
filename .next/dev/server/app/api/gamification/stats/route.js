@@ -1,0 +1,10 @@
+var R=require("../../../../chunks/[turbopack]_runtime.js")("server/app/api/gamification/stats/route.js")
+R.c("server/chunks/node_modules_48ef6895._.js")
+R.c("server/chunks/node_modules_next_9499137a._.js")
+R.c("server/chunks/node_modules_@opentelemetry_api_build_esm_7e8f41ca._.js")
+R.c("server/chunks/node_modules_@clerk_backend_dist_5deffbc1._.js")
+R.c("server/chunks/node_modules_86c1b7de._.js")
+R.c("server/chunks/[root-of-the-server]__ffbfcf39._.js")
+R.c("server/chunks/_next-internal_server_app_api_gamification_stats_route_actions_00861cf5.js")
+R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/app/api/gamification/stats/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/app/api/gamification/stats/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports

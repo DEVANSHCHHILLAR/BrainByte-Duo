@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/ASUS/Downloads/bite-sized-learning-app/app/creator/layout.tsx"],"sourcesContent":["import type React from \"react\"\nimport { redirect } from \"next/navigation\"\nimport { auth } from \"@clerk/nextjs/server\"\n\nexport default async function CreatorLayout({\n  children,\n}: {\n  children: React.ReactNode\n}) {\n  const { userId } = await auth()\n\n  if (!userId) {\n    redirect(\"/\")\n  }\n\n  return <>{children}</>\n}\n"],"names":[],"mappings":";;;;;AACA;AAAA;AACA;;;;AAEe,eAAe,cAAc,EAC1C,QAAQ,EAGT;IACC,MAAM,EAAE,MAAM,EAAE,GAAG,MAAM,IAAA,2LAAI;IAE7B,IAAI,CAAC,QAAQ;QACX,IAAA,iMAAQ,EAAC;IACX;IAEA,qBAAO;kBAAG;;AACZ"}}]
+}
